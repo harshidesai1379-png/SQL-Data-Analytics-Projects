@@ -1,0 +1,51 @@
+OrderID,CustomerID,OrderDate,PaymentMethod,OrderStatus
+1001,8,2025-03-25,Net Banking,Shipped
+1002,9,2025-11-24,Cash,Delivered
+1003,11,2025-01-29,Credit Card,Delivered
+1004,11,2025-07-25,Debit Card,Delivered
+1005,7,2025-10-18,Debit Card,Delivered
+1006,16,2025-07-22,Net Banking,Delivered
+1007,9,2025-03-13,Credit Card,Cancelled
+1008,18,2025-05-15,Cash,Shipped
+1009,19,2025-07-24,Debit Card,Delivered
+1010,5,2025-09-18,Net Banking,Delivered
+1011,2,2025-02-26,Credit Card,Delivered
+1012,14,2025-11-02,UPI,Shipped
+1013,13,2025-11-02,Net Banking,Cancelled
+1014,9,2025-10-11,UPI,Delivered
+1015,18,2025-05-17,Debit Card,Delivered
+1016,10,2025-08-11,Credit Card,Shipped
+1017,1,2025-05-15,Cash,Delivered
+1018,17,2025-02-24,Debit Card,Cancelled
+1019,20,2025-04-12,Credit Card,Delivered
+1020,6,2025-10-04,Cash,Delivered
+1021,20,2025-06-15,Net Banking,Delivered
+1022,4,2025-07-05,Debit Card,Delivered
+1023,2,2025-05-04,Cash,Delivered
+1024,3,2025-09-06,UPI,Cancelled
+1025,5,2025-03-07,Net Banking,Cancelled
+1026,6,2025-05-16,Cash,Cancelled
+1027,14,2025-04-19,Cash,Delivered
+1028,10,2025-07-24,Debit Card,Shipped
+1029,17,2025-08-20,UPI,Delivered
+1030,8,2025-02-02,Debit Card,Delivered
+1031,19,2025-10-11,Credit Card,Cancelled
+1032,8,2025-01-04,UPI,Delivered
+1033,8,2025-02-04,UPI,Delivered
+1034,3,2025-09-21,Credit Card,Delivered
+1035,16,2025-04-20,Cash,Delivered
+1036,19,2025-10-23,Net Banking,Delivered
+1037,16,2025-07-28,Credit Card,Delivered
+1038,4,2025-12-04,Net Banking,Delivered
+1039,14,2025-07-30,Net Banking,Delivered
+1040,4,2025-02-01,Net Banking,Delivered
+1041,4,2025-05-08,Credit Card,Delivered
+1042,18,2025-08-18,Credit Card,Shipped
+1043,6,2025-05-23,Net Banking,Delivered
+1044,3,2025-08-15,Cash,Delivered
+1045,2,2025-11-30,Cash,Delivered
+1046,3,2025-05-02,Credit Card,Shipped
+1047,16,2025-09-04,Credit Card,Shipped
+1048,2,2025-03-26,Net Banking,Delivered
+1049,13,2025-05-16,Net Banking,Delivered
+1050,14,2025-12-23,Cash,Shipped

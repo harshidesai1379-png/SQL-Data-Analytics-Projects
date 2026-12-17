@@ -1,0 +1,21 @@
+CustomerID,CustomerName,City,State,SignupDate,CustomerSegment
+1,Customer 1,Mumbai,Maharashtra,2024-01-13,VIP
+2,Customer 2,Chennai,Tamil Nadu,2024-05-05,Regular
+3,Customer 3,Delhi,Delhi,2025-01-12,Regular
+4,Customer 4,Mumbai,Maharashtra,2024-10-29,Premium
+5,Customer 5,Bangalore,Karnataka,2024-01-16,Regular
+6,Customer 6,Hyderabad,Telangana,2024-04-29,VIP
+7,Customer 7,Bangalore,Karnataka,2024-10-14,Regular
+8,Customer 8,Kolkata,West Bengal,2024-04-22,Premium
+9,Customer 9,Chennai,Tamil Nadu,2025-02-18,Regular
+10,Customer 10,Delhi,Delhi,2024-12-23,Premium
+11,Customer 11,Pune,Maharashtra,2024-05-22,Regular
+12,Customer 12,Hyderabad,Telangana,2025-05-05,Premium
+13,Customer 13,Mumbai,Maharashtra,2024-02-17,Premium
+14,Customer 14,Mumbai,Maharashtra,2024-07-02,Premium
+15,Customer 15,Chennai,Tamil Nadu,2025-02-17,Regular
+16,Customer 16,Ahmedabad,Gujarat,2024-10-01,Regular
+17,Customer 17,Kolkata,West Bengal,2024-02-10,VIP
+18,Customer 18,Chennai,Tamil Nadu,2025-02-28,VIP
+19,Customer 19,Pune,Maharashtra,2024-10-22,Regular
+20,Customer 20,Mumbai,Maharashtra,2024-01-24,VIP

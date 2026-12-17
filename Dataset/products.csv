@@ -1,0 +1,16 @@
+ProductID,ProductName,Category,SubCategory,SellingPrice,UnitCost
+101,Laptop Pro 14,Electronics,Laptop,60000,36145.0
+102,Laptop Air 13,Electronics,Laptop,48000,29594.84
+103,Wireless Mouse,Electronics,Accessories,1200,682.02
+104,Mechanical Keyboard,Electronics,Accessories,3500,2112.4
+105,Smartphone X,Electronics,Mobile,32000,18343.37
+106,Bluetooth Speaker,Electronics,Audio,4500,2762.7
+107,Office Chair,Furniture,Chair,8500,5917.76
+108,Study Table,Furniture,Table,6500,4120.42
+109,Bookshelf,Furniture,Storage,7200,4573.02
+110,Notebook Pack,Stationery,Notebook,450,269.18
+111,Premium Pen Set,Stationery,Writing,700,427.98
+112,Printer Paper,Stationery,Paper,600,459.26
+113,Backpack,Bags,Backpack,1800,1258.29
+114,Travel Bag,Bags,Travel,3200,2208.32
+115,Water Bottle,Lifestyle,Bottle,900,530.43
